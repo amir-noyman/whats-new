@@ -1,0 +1,12 @@
+{
+  "name": "snail-plugins",
+  "description": "Small, focused Claude Code plugins for everyday dev workflows.",
+  "owner": { "name": "Volcano Snail" },
+  "plugins": [
+    {
+      "name": "whats-new",
+      "source": "./plugins/whats-new",
+      "description": "A Claude Code skill that summarizes everything meaningful that changed in your website or product today (from git history) and updates your 'What's New' page — propose-then-approve, run daily."
+    }
+  ]
+}

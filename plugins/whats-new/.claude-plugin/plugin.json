@@ -1,0 +1,8 @@
+{
+  "name": "whats-new",
+  "description": "A Claude Code skill that writes your daily 'What's New'. It summarizes everything meaningful that changed in your website or product today — pulled straight from git history — keeps only what users care about, and proposes dated entries for your approval before updating your changelog or release-notes page.",
+  "version": "1.0.0",
+  "author": { "name": "Volcano Snail" },
+  "license": "MIT",
+  "keywords": ["whats-new", "changelog", "release-notes", "git", "daily-summary"]
+}
